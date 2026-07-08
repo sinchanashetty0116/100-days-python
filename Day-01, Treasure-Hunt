@@ -1,0 +1,45 @@
+print(r'''
+                _.--.
+                        _.-'_:-'||
+                    _.-'_.-::::'||
+               _.-:'_.-::::::'  ||
+             .'`-.-:::::::'     ||
+            /.'`;|:::::::'      ||_
+           ||   ||::::::'     _.;._'-._
+           ||   ||:::::'  _.-!oo @.!-._'-.
+           \'.  ||:::::.-!()oo @!()@.-'_.|
+            '.'-;|:.-'.&$@.& ()$%-'o.'\U||
+              `>'-.!@%()@'@_%-'_.-o _.|'||
+               ||-._'-.@.-'_.-' _.-o  |'||
+               ||=[ '-._.-\U/.-'    o |'||
+               || '-.]=|| |'|      o  |'||
+               ||      || |'|        _| ';
+               ||      || |'|    _.-'_.-'
+               |'-._   || |'|_.-'_.-'
+            jgs '-._'-.|| |' `_.-'
+                    '-.||_/.-'
+''')
+print("Welcome to Mystery Island")
+print("Your mission is to find the tressure")
+Direction = input("Where do you wanna go,? Type Left or Right").lower()
+if Direction == "right":
+    print("Game over")
+if Direction == "left" :
+     next = input("Do you wanna Swim or Wait?").lower()
+     if next == "swim":
+         print("Game over")
+if next == 'wait':
+    door = input("Pick a door: Red, Blue or Yellow").lower()
+    if door == "red":
+        print("Game over")
+    elif door == "blue":
+        print("Game over")
+    else:
+        print("Yeyyy, Saath karod")
+
+
+
+
+
+
+
